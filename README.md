@@ -1,7 +1,7 @@
 # Metallurgy Python Projects
 
 Author: Rohan Das  
-Department of Metallurgical & Materials Engineering  
+Department of Metallurgical & Material Engineering  
 Jadavpur University
 
 This repository contains Python programs for metallurgical calculations and simulations.
